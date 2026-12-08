@@ -1,15 +1,5 @@
 # Hi, I'm **Ezekiel** 👋
 
-<pre align="center">
-                                      
-███████  █████  ███████ ██    ██ 
-██      ██   ██    ███   ██  ██  
-█████   ███████   ███     ████   
-██      ██   ██  ███       ██    
-███████ ██   ██ ███████    ██    
-
-</pre>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=600&color=58A6FF&center=true&vCenter=true&width=500&lines=Hello+World!;Currently+Learning+...;One+commit+at+a+time" alt="Typing SVG" />
 </p>
